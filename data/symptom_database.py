@@ -1,0 +1,307 @@
+"""MedSafe AI — Symptom Database: Symptoms, factors, remedies, yoga, diet, warnings."""
+
+SYMPTOM_DB = {
+    "headache": {
+        "factors": [
+            "Tension and stress",
+            "Dehydration",
+            "Eye strain from screens",
+            "Sinusitis or nasal congestion",
+            "Caffeine withdrawal",
+            "High blood pressure",
+        ],
+        "remedies": [
+            "Drink 2–3 glasses of water immediately",
+            "Apply a cold or warm compress to forehead/neck",
+            "Rest in a quiet, dark room",
+            "Gentle scalp massage",
+        ],
+        "yoga": [
+            "Child's Pose (Balasana) — relieves tension",
+            "Cat-Cow stretch — eases neck stiffness",
+            "Seated Forward Bend — calms nervous system",
+            "Alternate nostril breathing (Nadi Shodhana)",
+        ],
+        "diet": [
+            "Stay well hydrated throughout the day",
+            "Limit caffeine and alcohol",
+            "Eat regular meals — avoid skipping",
+            "Include magnesium-rich foods (nuts, seeds, leafy greens)",
+        ],
+        "warnings": [
+            "Sudden, severe 'thunderclap' headache",
+            "Headache with fever, stiff neck, confusion",
+            "Headache after a head injury",
+            "Vision changes or weakness accompanying headache",
+        ],
+    },
+    "fever": {
+        "factors": [
+            "Viral or bacterial infection",
+            "Inflammatory conditions",
+            "Heat exhaustion",
+            "Reaction to medication or vaccination",
+        ],
+        "remedies": [
+            "Rest and increase fluid intake (water, ORS, coconut water)",
+            "Light, cool clothing and a well-ventilated room",
+            "Lukewarm sponge bath to help lower temperature",
+            "Monitor temperature every few hours",
+        ],
+        "yoga": [
+            "Deep diaphragmatic breathing to support immune system",
+            "Shavasana (Corpse Pose) — complete rest and recovery",
+            "Avoid vigorous yoga practice while febrile",
+        ],
+        "diet": [
+            "Light, easily digestible foods (khichdi, soups, broths)",
+            "Avoid heavy, oily, or spicy food",
+            "Vitamin C-rich foods (citrus, amla) to support immunity",
+            "Warm ginger-honey-lemon water",
+        ],
+        "warnings": [
+            "Temperature above 103°F (39.4°C) in adults",
+            "Fever lasting more than 3 days without improvement",
+            "Fever with skin rash, difficulty breathing, or stiff neck",
+            "Fever in infants under 3 months (seek immediate care)",
+        ],
+    },
+    "chest pain": {
+        "factors": [
+            "Muscle strain or costochondritis",
+            "GERD / Acid reflux",
+            "Anxiety or panic attack",
+            "Cardiac causes (angina, heart attack)",
+            "Pulmonary embolism",
+            "Pericarditis",
+        ],
+        "remedies": [
+            "Stop any physical activity immediately and rest",
+            "If anxiety-related: slow, deep belly breathing",
+            "Antacids may help if pain is burning/related to meals",
+            "Do not self-medicate — seek evaluation",
+        ],
+        "yoga": [
+            "Avoid intense yoga if chest pain is active",
+            "Gentle pranayama ONLY if anxiety-related: 4-7-8 breathing",
+            "Sukhasana with slow breathing for panic-related discomfort",
+        ],
+        "diet": [
+            "Avoid large, heavy meals",
+            "Limit caffeine, alcohol, spicy foods if GERD-related",
+            "Small, frequent meals",
+            "Eat slowly and avoid lying down immediately after eating",
+        ],
+        "warnings": [
+            "Chest pain with shortness of breath — call emergency services",
+            "Pain radiating to left arm, jaw, or back",
+            "Sweating, nausea, and dizziness with chest pain",
+            "Any chest pain that is severe or lasts more than a few minutes",
+        ],
+    },
+    "nausea": {
+        "factors": [
+            "Gastroenteritis (stomach bug)",
+            "Motion sickness",
+            "Medication side effects",
+            "Pregnancy (morning sickness)",
+            "Food poisoning",
+            "Anxiety or stress",
+            "Inner ear issues",
+        ],
+        "remedies": [
+            "Sip small amounts of clear fluids frequently",
+            "Ginger tea or ginger candies — natural anti-nausea",
+            "Rest in a cool, well-ventilated area",
+            "Avoid strong smells",
+            "BRAT diet: Banana, Rice, Applesauce, Toast",
+        ],
+        "yoga": [
+            "Vajrasana (Thunderbolt Pose) after meals — aids digestion",
+            "Gentle Pranayama: slow, deep breaths",
+            "Avoid forward bends or inversions when nauseous",
+        ],
+        "diet": [
+            "Eat small, bland, low-fat meals",
+            "Avoid dairy, greasy, fried, or spicy foods",
+            "Cold foods often more tolerable than hot when nauseous",
+            "Stay hydrated — ORS if vomiting has occurred",
+        ],
+        "warnings": [
+            "Nausea with severe abdominal pain",
+            "Nausea with blood in vomit",
+            "Persistent vomiting leading to inability to keep fluids down",
+            "Nausea with chest pain or difficulty breathing",
+        ],
+    },
+    "dizziness": {
+        "factors": [
+            "Dehydration or low blood pressure",
+            "Inner ear disturbance (BPPV, labyrinthitis)",
+            "Anaemia or low blood sugar",
+            "Anxiety or hyperventilation",
+            "Medication side effects",
+            "Standing up too quickly (orthostatic hypotension)",
+        ],
+        "remedies": [
+            "Sit or lie down immediately when dizzy — avoid falls",
+            "Drink water if dehydration is suspected",
+            "Eat something if blood sugar may be low",
+            "Move slowly when changing positions",
+        ],
+        "yoga": [
+            "Balasana (Child's Pose) — grounding, reduces dizziness",
+            "Shanmukhi Mudra — calms vestibular system",
+            "Avoid inversions (headstand, shoulder stand) when dizzy",
+        ],
+        "diet": [
+            "Avoid skipping meals; maintain stable blood sugar",
+            "Stay well hydrated",
+            "Limit alcohol and caffeine",
+            "Increase sodium mildly if low blood pressure is the cause (doctor's advice)",
+        ],
+        "warnings": [
+            "Sudden, severe dizziness with no clear cause",
+            "Dizziness with slurred speech or facial drooping (stroke sign)",
+            "Dizziness after a head injury",
+            "Fainting or loss of consciousness",
+        ],
+    },
+    "shortness of breath": {
+        "factors": [
+            "Asthma or COPD exacerbation",
+            "Anxiety or panic attack",
+            "Physical deconditioning",
+            "Anaemia",
+            "Heart conditions",
+            "Respiratory infections (pneumonia)",
+            "Pulmonary embolism",
+        ],
+        "remedies": [
+            "Sit upright or lean forward slightly — eases breathing",
+            "Pursed-lip breathing: inhale through nose, exhale slowly through pursed lips",
+            "Use prescribed inhaler if asthmatic",
+            "Calm environment if anxiety-related",
+        ],
+        "yoga": [
+            "Pranayama: Anulom Vilom (Alternate Nostril Breathing)",
+            "Bhramari (Humming Bee Breath) — calms respiratory system",
+            "Avoid vigorous yoga during active breathlessness",
+        ],
+        "diet": [
+            "Maintain healthy weight to reduce strain on lungs",
+            "Avoid exposure to smoke, dust, allergens",
+            "Anti-inflammatory diet: turmeric, ginger, omega-3",
+            "Stay hydrated to keep airways moist",
+        ],
+        "warnings": [
+            "Sudden, severe shortness of breath — call emergency",
+            "Difficulty breathing at rest or with minimal activity",
+            "Breathing difficulty with chest pain or bluish lips/fingertips",
+            "Shortness of breath that wakes you from sleep",
+        ],
+    },
+    "fatigue": {
+        "factors": [
+            "Poor sleep quality or insufficient sleep",
+            "Anaemia (low haemoglobin)",
+            "Hypothyroidism",
+            "Nutritional deficiencies (B12, Vitamin D, Iron)",
+            "Depression or anxiety",
+            "Chronic infection or illness",
+            "Dehydration",
+            "Overexertion",
+        ],
+        "remedies": [
+            "Prioritize 7–8 hours of quality sleep",
+            "Take short breaks every 90 minutes during work",
+            "Avoid screens 1 hour before bed",
+            "Stay hydrated — even mild dehydration causes fatigue",
+        ],
+        "yoga": [
+            "Yoga Nidra (Yogic Sleep) — deeply restorative",
+            "Viparita Karani (Legs-up-the-wall) — restores energy",
+            "Surya Namaskar (Sun Salutation) — gentle morning energizer",
+            "Alternate nostril breathing — balances energy levels",
+        ],
+        "diet": [
+            "Iron-rich foods: spinach, lentils, pomegranate, meat",
+            "B12: eggs, fish, dairy, or supplements",
+            "Vitamin D: sunlight exposure 15–20 mins daily",
+            "Complex carbohydrates for sustained energy: oats, whole grains",
+        ],
+        "warnings": [
+            "Extreme, unexplained fatigue lasting over 2 weeks",
+            "Fatigue with unexplained weight loss or night sweats",
+            "Fatigue with jaundice or swelling",
+            "Fatigue accompanied by shortness of breath or chest pain",
+        ],
+    },
+    "stomach pain": {
+        "factors": [
+            "Gastritis or acid reflux",
+            "Irritable Bowel Syndrome (IBS)",
+            "Gas and bloating",
+            "Constipation",
+            "Food intolerance or sensitivity",
+            "Menstrual cramps",
+            "Appendicitis (right lower pain)",
+        ],
+        "remedies": [
+            "Apply a warm compress or heating pad to abdomen",
+            "Peppermint tea — soothes gut spasms",
+            "Ginger tea — reduces inflammation and nausea",
+            "Walk gently — helps move trapped gas",
+        ],
+        "yoga": [
+            "Pawanmuktasana (Wind-Relieving Pose) — excellent for gas",
+            "Vajrasana after meals — improves digestion",
+            "Child's Pose — relieves abdominal tension",
+            "Supine Spinal Twist — gentle massage for intestines",
+        ],
+        "diet": [
+            "Avoid trigger foods: spicy, oily, raw foods during a flare",
+            "Eat smaller, more frequent meals",
+            "Include probiotics: yogurt, fermented foods",
+            "Increase soluble fiber: oats, banana, psyllium husk",
+        ],
+        "warnings": [
+            "Severe or sudden abdominal pain",
+            "Pain concentrated in lower right abdomen (possible appendicitis)",
+            "Abdominal pain with fever and vomiting",
+            "Blood in stool or black/tarry stools",
+        ],
+    },
+}
+
+DEFAULT_GUIDANCE = {
+    "factors": [
+        "Stress or lifestyle factors",
+        "Dietary habits",
+        "Sleep disruption",
+        "Underlying health conditions",
+    ],
+    "remedies": [
+        "Rest adequately",
+        "Stay hydrated",
+        "Monitor your symptoms",
+        "Consult a healthcare provider if symptoms persist",
+    ],
+    "yoga": [
+        "Deep breathing (Pranayama) — 5 minutes daily",
+        "Shavasana — complete relaxation",
+        "Gentle stretching based on your energy level",
+    ],
+    "diet": [
+        "Eat balanced meals",
+        "Stay well hydrated",
+        "Avoid processed and junk food",
+        "Include fruits and vegetables",
+    ],
+    "warnings": [
+        "Symptoms worsening rapidly",
+        "Severe or unbearable pain",
+        "Accompanying chest pain or difficulty breathing",
+        "Symptoms persisting beyond 3 days",
+    ],
+}

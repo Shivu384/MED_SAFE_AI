@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedSafe AI — Intelligent Healthcare Assistance Platform</title>
+  <meta name="description" content="MedSafe AI provides medication safety awareness, symptom understanding, and early health risk identification through AI-powered educational tools. Not a substitute for professional medical advice." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="bg-particles" id="bgParticles"></div>
+  <div class="bg-grid"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <div class="brand-icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <path d="M14 2L14 26M2 14L26 14" stroke="#00d4ff" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="14" cy="14" r="12" stroke="#00d4ff" stroke-width="1.5" stroke-dasharray="4 2"/>
+            <circle cx="14" cy="14" r="4" fill="#00d4ff" opacity="0.8"/>
+          </svg>
+        </div>
+        <span class="brand-name">MedSafe <span class="brand-ai">AI</span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#modules" class="nav-link" data-section="modules">Modules</a></li>
+        <li><a href="#interaction-checker" class="nav-link" data-section="interaction-checker">Interactions</a></li>
+        <li><a href="#prescription" class="nav-link" data-section="prescription">Prescription</a></li>
+        <li><a href="#symptoms" class="nav-link" data-section="symptoms">Symptoms</a></li>
+        <li><a href="#side-effects" class="nav-link" data-section="side-effects">Side Effects</a></li>
+        <li><a href="#emergency" class="nav-link" data-section="emergency">Emergency</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Educational Platform Only — Not Medical Advice
+        </div>
+        <h1 class="hero-title">
+          Your Intelligent<br/>
+          <span class="gradient-text">Healthcare</span><br/>
+          Assistant
+        </h1>
+        <p class="hero-description">
+          MedSafe AI helps you understand medications, symptoms, and health risks through structured,
+          AI-powered educational guidance. Always consult a licensed medical professional for diagnosis and treatment.
+        </p>
+        <div class="hero-actions">
+          <a href="#modules" class="btn btn-primary" id="exploreBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            Explore Modules
+          </a>
+          <a href="#interaction-checker" class="btn btn-outline">
+            Check Interactions
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-value">5</span>
+            <span class="stat-label">AI Modules</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-value">1000+</span>
+            <span class="stat-label">Drug Interactions</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-value">24/7</span>
+            <span class="stat-label">Availability</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="pulse-ring"></div>
+        <div class="pulse-ring delay-1"></div>
+        <div class="pulse-ring delay-2"></div>
+        <div class="hero-orb">
+          <div class="orb-inner">
+            <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+              <path d="M40 10L40 70M10 40L70 40" stroke="#00d4ff" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="40" cy="40" r="34" stroke="#00d4ff" stroke-width="1.5" stroke-dasharray="6 3" opacity="0.6"/>
+              <circle cx="40" cy="40" r="16" fill="#00d4ff" opacity="0.15"/>
+              <circle cx="40" cy="40" r="8" fill="#00d4ff" opacity="0.6"/>
+              <!-- ECG line -->
+              <path d="M10 50 L22 50 L26 35 L30 60 L35 25 L38 55 L42 55 L46 50 L70 50" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+          </div>
+          <div class="floating-card card-1">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#00d4ff"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+            <span>Risk: LOW</span>
+          </div>
+          <div class="floating-card card-2">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#00ff88"><circle cx="12" cy="12" r="10"/><path d="M9 12L11 14L15 10" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+            <span>Safe Combo</span>
+          </div>
+          <div class="floating-card card-3">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#ffaa00"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+            <span>1 Interaction</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Disclaimer Banner -->
+    <div class="disclaimer-banner">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffaa00" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+      <p><strong>Important:</strong> MedSafe AI is strictly an educational tool. All information provided is for general awareness only and does not constitute medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional.</p>
+    </div>
+
+    <!-- Modules Overview -->
+    <section class="modules-section" id="modules">
+      <div class="section-header">
+        <span class="section-tag">AI-Powered Modules</span>
+        <h2 class="section-title">Everything You Need for<br/><span class="gradient-text">Medication Safety</span></h2>
+        <p class="section-subtitle">Five intelligent modules working together to keep you informed and safe</p>
+      </div>
+      <div class="modules-grid">
+        <a href="#interaction-checker" class="module-card" id="mod-interaction">
+          <div class="module-icon-wrap" style="--accent: #00d4ff">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <rect x="4" y="8" width="10" height="16" rx="5" stroke="#00d4ff" stroke-width="2"/>
+              <rect x="18" y="8" width="10" height="16" rx="5" stroke="#00d4ff" stroke-width="2"/>
+              <path d="M14 16C14 16 15 13 16 16C17 19 18 16 18 16" stroke="#ff4d6d" stroke-width="2" stroke-linecap="round"/>
+              <path d="M8 16h4M20 16h4" stroke="#00d4ff" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Medicine Interaction Checker</h3>
+          <p>Check for drug–drug interactions and get clear safety notes on your medication combinations.</p>
+          <div class="module-arrow">→</div>
+        </a>
+        <a href="#prescription" class="module-card" id="mod-prescription">
+          <div class="module-icon-wrap" style="--accent: #a78bfa">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <rect x="6" y="2" width="20" height="28" rx="3" stroke="#a78bfa" stroke-width="2"/>
+              <path d="M10 10h12M10 15h12M10 20h8" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="22" cy="22" r="6" fill="#0a0f1e" stroke="#a78bfa" stroke-width="2"/>
+              <path d="M20 22h4M22 20v4" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Prescription Analyzer</h3>
+          <p>Extract medicines and active ingredients from prescriptions with simple explanations of each drug's purpose.</p>
+          <div class="module-arrow">→</div>
+        </a>
+        <a href="#symptoms" class="module-card" id="mod-symptoms">
+          <div class="module-icon-wrap" style="--accent: #00ff88">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="12" r="8" stroke="#00ff88" stroke-width="2"/>
+              <path d="M12 28c0-4 8-4 8 0" stroke="#00ff88" stroke-width="2" stroke-linecap="round"/>
+              <path d="M4 16h4M24 16h4M16 4v-2" stroke="#00ff88" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+              <circle cx="13" cy="11" r="1.5" fill="#00ff88"/>
+              <circle cx="19" cy="11" r="1.5" fill="#00ff88"/>
+              <path d="M13 15c1 1.5 5 1.5 6 0" stroke="#00ff88" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+            </svg>
+          </div>
+          <h3>Symptom & Doubt Solver</h3>
+          <p>Describe your symptoms and receive structured educational guidance, home remedies, and warning signs.</p>
+          <div class="module-arrow">→</div>
+        </a>
+        <a href="#side-effects" class="module-card" id="mod-sideeffects">
+          <div class="module-icon-wrap" style="--accent: #fb923c">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M16 4L28 28H4L16 4Z" stroke="#fb923c" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M16 13v6M16 22v2" stroke="#fb923c" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="16" cy="16" r="14" stroke="#fb923c" stroke-width="1" opacity="0.3"/>
+            </svg>
+          </div>
+          <h3>Side-Effect Monitor</h3>
+          <p>Log your medication experience and get educational insights on possible contributing factors.</p>
+          <div class="module-arrow">→</div>
+        </a>
+        <a href="#emergency" class="module-card mod-wide" id="mod-emergency">
+          <div class="module-icon-wrap" style="--accent: #ff4d6d">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="13" stroke="#ff4d6d" stroke-width="2"/>
+              <path d="M2 16h4M26 16h4M16 2v4M16 26v4" stroke="#ff4d6d" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+              <path d="M8 16h16" stroke="#ff4d6d" stroke-width="2" stroke-linecap="round"/>
+              <path d="M13 11l3 5 3-5" stroke="#ff4d6d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <circle cx="16" cy="22" r="2" fill="#ff4d6d"/>
+            </svg>
+          </div>
+          <h3>Emergency Risk Predictor</h3>
+          <p>Get a transparent LOW / MEDIUM / HIGH risk assessment with clear next-step guidance when symptoms suggest potential danger.</p>
+          <div class="module-arrow">→</div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Module 1: Medicine Interaction Checker -->
+    <section class="tool-section" id="interaction-checker">
+      <div class="tool-container">
+        <div class="tool-header">
+          <div class="tool-icon" style="--accent: #00d4ff">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+              <rect x="4" y="8" width="10" height="16" rx="5" stroke="#00d4ff" stroke-width="2"/>
+              <rect x="18" y="8" width="10" height="16" rx="5" stroke="#00d4ff" stroke-width="2"/>
+              <path d="M14 16C14 16 15 13 16 16C17 19 18 16 18 16" stroke="#ff4d6d" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <span class="tool-tag" style="color:#00d4ff">Module 1</span>
+            <h2>Medicine Interaction Checker</h2>
+            <p>Enter two or more medicines to check for known drug–drug interactions.</p>
+          </div>
+        </div>
+        <div class="tool-body">
+          <div class="medicine-input-area" id="medicineInputArea">
+            <div class="medicine-tags-wrapper" id="medicineTags">
+              <input type="text" id="medicineInput" class="medicine-text-input" 
+                placeholder="Type a medicine name and press Enter or comma…" 
+                autocomplete="off" />
+            </div>
+          </div>
+          <div class="suggestions-dropdown" id="suggestionsDropdown"></div>
+          <div class="input-hint">💊 Try: <span class="hint-pill" onclick="addSuggestion('Aspirin')">Aspirin</span>, <span class="hint-pill" onclick="addSuggestion('Warfarin')">Warfarin</span>, <span class="hint-pill" onclick="addSuggestion('Ibuprofen')">Ibuprofen</span>, <span class="hint-pill" onclick="addSuggestion('Metformin')">Metformin</span></div>
+          <button class="btn btn-primary btn-full" id="checkInteractionBtn" onclick="checkInteractions()">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            Check Interactions
+          </button>
+          <div class="result-container" id="interactionResult"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 2: Prescription Analyzer -->
+    <section class="tool-section alt-bg" id="prescription">
+      <div class="tool-container">
+        <div class="tool-header">
+          <div class="tool-icon" style="--accent: #a78bfa">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+              <rect x="6" y="2" width="20" height="28" rx="3" stroke="#a78bfa" stroke-width="2"/>
+              <path d="M10 10h12M10 15h12M10 20h8" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <span class="tool-tag" style="color:#a78bfa">Module 2</span>
+            <h2>Prescription Analyzer</h2>
+            <p>Describe or paste your prescription details to extract and understand each medicine.</p>
+          </div>
+        </div>
+        <div class="tool-body">
+          <textarea class="styled-textarea" id="prescriptionInput" rows="6" 
+            placeholder="Paste prescription text here... Example:&#10;1. Tab. Metformin 500mg - twice daily after food&#10;2. Cap. Atorvastatin 10mg - once at night&#10;3. Tab. Ramipril 5mg - once in the morning"></textarea>
+          <button class="btn btn-primary btn-full" id="analyzePrescriptionBtn" onclick="analyzePrescription()" style="--btn-accent: #a78bfa">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            Analyze Prescription
+          </button>
+          <div class="result-container" id="prescriptionResult"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 3: Symptom Solver -->
+    <section class="tool-section" id="symptoms">
+      <div class="tool-container">
+        <div class="tool-header">
+          <div class="tool-icon" style="--accent: #00ff88">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="12" r="8" stroke="#00ff88" stroke-width="2"/>
+              <path d="M12 28c0-4 8-4 8 0" stroke="#00ff88" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="13" cy="11" r="1.5" fill="#00ff88"/>
+              <circle cx="19" cy="11" r="1.5" fill="#00ff88"/>
+            </svg>
+          </div>
+          <div>
+            <span class="tool-tag" style="color:#00ff88">Module 3</span>
+            <h2>Symptom & Doubt Solver</h2>
+            <p>Describe what you're experiencing to receive structured educational guidance.</p>
+          </div>
+        </div>
+        <div class="tool-body">
+          <div class="quick-symptoms">
+            <span class="qs-label">Quick select:</span>
+            <button class="qs-btn" onclick="appendSymptom('headache')">Headache</button>
+            <button class="qs-btn" onclick="appendSymptom('fever')">Fever</button>
+            <button class="qs-btn" onclick="appendSymptom('chest pain')">Chest Pain</button>
+            <button class="qs-btn" onclick="appendSymptom('nausea')">Nausea</button>
+            <button class="qs-btn" onclick="appendSymptom('dizziness')">Dizziness</button>
+            <button class="qs-btn" onclick="appendSymptom('shortness of breath')">Shortness of Breath</button>
+            <button class="qs-btn" onclick="appendSymptom('fatigue')">Fatigue</button>
+            <button class="qs-btn" onclick="appendSymptom('stomach pain')">Stomach Pain</button>
+          </div>
+          <textarea class="styled-textarea" id="symptomInput" rows="5" 
+            placeholder="Describe your symptoms in detail... Example: I have been experiencing severe headache for 2 days, mild fever of 100°F, and muscle aches. The headache worsens when I bend forward."></textarea>
+          <button class="btn btn-primary btn-full" id="solveSymptomBtn" onclick="solveSymptoms()" style="--btn-accent: #00ff88">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Get Guidance
+          </button>
+          <div class="result-container" id="symptomResult"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 4: Side Effect Monitor -->
+    <section class="tool-section alt-bg" id="side-effects">
+      <div class="tool-container">
+        <div class="tool-header">
+          <div class="tool-icon" style="--accent: #fb923c">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+              <path d="M16 4L28 28H4L16 4Z" stroke="#fb923c" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M16 13v6M16 22v2" stroke="#fb923c" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <span class="tool-tag" style="color:#fb923c">Module 4</span>
+            <h2>Side-Effect Monitor</h2>
+            <p>Log your medication experience to understand possible contributing factors.</p>
+          </div>
+        </div>
+        <div class="tool-body">
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label" for="seAge">Age</label>
+              <input type="number" id="seAge" class="styled-input" placeholder="e.g. 45" min="1" max="120" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="seGender">Gender</label>
+              <select id="seGender" class="styled-select">
+                <option value="">Select gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other / Prefer not to say</option>
+              </select>
+            </div>
+            <div class="form-group span-2">
+              <label class="form-label" for="seMedicine">Medicine Taken</label>
+              <input type="text" id="seMedicine" class="styled-input" placeholder="e.g. Ibuprofen 400mg" />
+            </div>
+            <div class="form-group span-2">
+              <label class="form-label" for="seDosage">Dosage & Timing</label>
+              <input type="text" id="seDosage" class="styled-input" placeholder="e.g. 400mg, once after lunch" />
+            </div>
+            <div class="form-group span-2">
+              <label class="form-label" for="seExperience">Post-Medication Experience</label>
+              <textarea id="seExperience" class="styled-textarea" rows="4" 
+                placeholder="Describe what you experienced after taking the medicine... Example: About 2 hours after taking the tablet, I felt nauseous and had mild stomach discomfort. Also noticed some drowsiness."></textarea>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-full" id="analyzeSEBtn" onclick="analyzeSideEffects()" style="--btn-accent: #fb923c">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            Analyze My Experience
+          </button>
+          <div class="result-container" id="sideEffectResult"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 5: Emergency Risk Predictor -->
+    <section class="tool-section emergency-section" id="emergency">
+      <div class="tool-container">
+        <div class="tool-header">
+          <div class="tool-icon" style="--accent: #ff4d6d">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="13" stroke="#ff4d6d" stroke-width="2"/>
+              <path d="M8 16h16M13 11l3 5 3-5" stroke="#ff4d6d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <circle cx="16" cy="22" r="2" fill="#ff4d6d"/>
+            </svg>
+          </div>
+          <div>
+            <span class="tool-tag" style="color:#ff4d6d">Module 5</span>
+            <h2>Emergency Risk Predictor</h2>
+            <p>Assess the urgency level of your symptoms and get clear next-step guidance.</p>
+          </div>
+        </div>
+        <div class="tool-body">
+          <div class="emergency-notice">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#ff4d6d"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+            <span>If you are experiencing a life-threatening emergency, <strong>call 112 / 911 immediately</strong> — do not use this tool.</span>
+          </div>
+          <div class="form-grid">
+            <div class="form-group span-2">
+              <label class="form-label" for="erSymptoms">Describe Your Symptoms</label>
+              <textarea id="erSymptoms" class="styled-textarea" rows="4" 
+                placeholder="Describe your current symptoms in detail... Include onset, severity, duration, and any relevant context."></textarea>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="erAge">Age</label>
+              <input type="number" id="erAge" class="styled-input" placeholder="e.g. 58" min="1" max="120" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="erConditions">Known Conditions (optional)</label>
+              <input type="text" id="erConditions" class="styled-input" placeholder="e.g. Diabetes, Hypertension" />
+            </div>
+          </div>
+          <button class="btn btn-danger btn-full" id="assessRiskBtn" onclick="assessEmergencyRisk()">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            Assess Risk Level
+          </button>
+          <div class="result-container" id="emergencyResult"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="nav-brand">
+            <div class="brand-icon">
+              <svg width="22" height="22" viewBox="0 0 28 28" fill="none">
+                <path d="M14 2L14 26M2 14L26 14" stroke="#00d4ff" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="14" cy="14" r="12" stroke="#00d4ff" stroke-width="1.5" stroke-dasharray="4 2"/>
+                <circle cx="14" cy="14" r="4" fill="#00d4ff" opacity="0.8"/>
+              </svg>
+            </div>
+            <span class="brand-name">MedSafe <span class="brand-ai">AI</span></span>
+          </div>
+          <p class="footer-tagline">Intelligent Healthcare Assistance Platform</p>
+        </div>
+        <div class="footer-disclaimer">
+          <p>⚠️ <strong>Medical Disclaimer:</strong> MedSafe AI is an educational platform only. All content is for general informational purposes and does not constitute medical advice, diagnosis, or treatment. Always seek the advice of your physician or other qualified health provider with any questions you may have regarding a medical condition. Never disregard professional medical advice or delay in seeking it because of something you have read on this platform.</p>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 MedSafe AI — For Educational Purposes Only</span>
+          <span>Not a substitute for professional medical advice</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
